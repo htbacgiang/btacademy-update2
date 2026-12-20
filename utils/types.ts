@@ -1,0 +1,94 @@
+export interface FaqItem {
+  question: string;
+  answer: string;
+}
+
+export interface PostDetail {
+  id: string;
+  title: string;
+  slug: string;
+  meta: string;
+  category: string;
+  tags: string[];
+  thumbnail?: string;
+  createdAt: string;
+  isDraft?: boolean;
+  isFeatured?: boolean;
+  featuredOrder?: number | null;
+  faq?: FaqItem[];
+  isDirectPost?: boolean;
+}
+
+// URL công khai của bài viết: bài "đăng trực tiếp" nằm ở /{slug}, còn lại ở /bai-viet/{slug}
+export const getPostPath = (post: { slug: string; isDirectPost?: boolean }) =>
+  post.isDirectPost ? `/${post.slug}` : `/bai-viet/${post.slug}`;
+
+export interface IncomingPost {
+  title: string;
+  content: string;
+  slug: string;
+  meta: string;
+  tags: string;
+  category: string;
+  thumbnail?: string;
+  faq?: string | FaqItem[];
+}
+
+export interface UserProfile {
+  id: string;
+  name: string;
+  email: string;
+  avatar: string | undefined;
+  role: "user" | "admin";
+}
+
+export type replyComments = CommentResponse[];
+export interface CommentResponse {
+  id: string;
+  content: string;
+  createdAt: string;
+  likes: number;
+  likedByOwner?: boolean;
+  replies?: replyComments;
+  repliedTo?: string;
+  chiefComment: boolean;
+  owner: { name: string; id: string; avatar?: string };
+}
+
+export interface LatestComment {
+  id: string;
+  owner: {
+    id: string;
+    name: string;
+    avatar?: string;
+  };
+  content: string;
+  belongsTo: {
+    id: string;
+    title: string;
+    slug: string;
+  };
+}
+
+export interface LatestUserProfile {
+  id: string;
+  name: string;
+  avatar?: string;
+  provider: string;
+  email: string;
+}
+// Define the type for product data, separate from the ProductItem component
+export interface ProductItemType {
+  id: string;
+  title: string;
+  slug: string;
+  meta: string;
+  image?: string;
+}
+export interface OrderDetail {
+  id: string;
+  customerName: string;
+  createdAt: string;
+  total: number;
+  status: string;
+}

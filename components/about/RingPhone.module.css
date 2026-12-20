@@ -1,0 +1,81 @@
+/* HelpComponent.module.css */
+
+.helpContainer {
+  position: fixed;
+  bottom: 25px;
+  right: 20px;
+  z-index: 9999;
+  pointer-events: none;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  align-items: center;
+}
+
+.phoneRing,
+.zaloRing {
+  position: relative;
+  width: 48px;
+  height: 48px;
+  cursor: pointer;
+  pointer-events: auto;
+  transition: transform 0.3s ease;
+}
+
+.phoneRing:hover,
+.zaloRing:hover {
+  transform: scale(1.08);
+}
+
+/* Links & Buttons inside rings */
+.phoneRing a,
+.phoneRing button,
+.zaloRing a,
+.zaloRing button {
+  position: relative;
+  z-index: 10;
+  width: 48px;
+  height: 48px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: transparent;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  pointer-events: auto;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.18);
+  transition: all 0.3s ease;
+  overflow: hidden;
+}
+
+.phoneRing a:hover,
+.phoneRing button:hover,
+.zaloRing a:hover,
+.zaloRing button:hover {
+  transform: scale(1.08);
+  box-shadow: 0 5px 16px rgba(0, 132, 255, 0.35);
+}
+
+@media (max-width: 768px) {
+  .helpContainer {
+    bottom: 20px;
+    right: 15px;
+    gap: 6px;
+  }
+
+  .phoneRing,
+  .zaloRing {
+    width: 42px;
+    height: 42px;
+  }
+
+  .phoneRing a,
+  .phoneRing button,
+  .zaloRing a,
+  .zaloRing button {
+    width: 42px;
+    height: 42px;
+  }
+}
