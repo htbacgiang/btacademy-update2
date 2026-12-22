@@ -14,7 +14,7 @@ import {
   clearDashboardThemeFromDocument,
   readStoredDashboardTheme,
 } from "../hooks/useDashboardTheme";
-import { SAME_AS } from "../utils/siteInfo";
+import { SAME_AS, POSTAL_ADDRESSES, CONTACT_EMAIL } from "../utils/siteInfo";
 
 const DynamicSitePopup = dynamic(
   () => import("../components/campaigns/DynamicSitePopup"),
@@ -102,24 +102,19 @@ function MyApp({ Component, pageProps = {} }) {
                     image: "https://btacademy.com.vn/logobtacademy.png",
                     description:
                       "BT Academy - Trung tâm đào tạo MC, dẫn chương trình, phát thanh viên, luyện giọng nói và kỹ năng giao tiếp.",
-                    email: "daotaogiongnoi@gmail.com",
+                    email: CONTACT_EMAIL,
                     sameAs: SAME_AS,
                     contactPoint: [
                       {
                         "@type": "ContactPoint",
                         telephone: "+84-988-027-494",
-                        email: "daotaogiongnoi@gmail.com",
+                        email: CONTACT_EMAIL,
                         contactType: "customer service",
                         areaServed: "VN",
                         availableLanguage: "Vietnamese",
                       },
                     ],
-                    address: {
-                      "@type": "PostalAddress",
-                      streetAddress: "19 Nguyễn Gia Thiều, Hoàn Kiếm",
-                      addressLocality: "Hà Nội",
-                      addressCountry: "VN",
-                    },
+                    address: POSTAL_ADDRESSES,
                   },
                   {
                     "@context": "https://schema.org",

@@ -5,6 +5,7 @@ import DefaultLayout from '../components/layout/DefaultLayout';
 import { FaCalendarAlt, FaList, FaGraduationCap } from 'react-icons/fa';
 import Link from 'next/link';
 import RegistrationPopup from '../components/common/RegistrationPopup';
+import { SAME_AS, POSTAL_ADDRESSES, CONTACT_EMAIL } from '../utils/siteInfo';
 
 // Lazy load components for better performance - use opening-specific components
 const OpeningCalendarView = dynamic(() => import('../components/common/OpeningCalendarView'), { ssr: false });
@@ -84,27 +85,13 @@ export default function ClassSchedulePage() {
               url: "https://btacademy.com.vn/lich-khai-giang",
               description: `Lịch khai giảng các khóa học đào tạo MC chuyên nghiệp tháng ${currentMonth}/${currentYear} tại Hà Nội và Thái Nguyên`,
               telephone: "+84-988-027-494",
-              email: "daotaogiongnoi@gmail.com",
-              address: [
-                {
-                  "@type": "PostalAddress",
-                  name: "BT Academy CS1 Hà Nội",
-                  streetAddress: "19 Nguyễn Gia Thiều, Hoàn Kiếm",
-                  addressLocality: "Hà Nội",
-                  addressCountry: "VN",
-                },
-                {
-                  "@type": "PostalAddress",
-                  name: "BT Academy CS2 Thái Nguyên",
-                  streetAddress: "Tòa nhà Viettel, Số 4 Hoàng Văn Thụ",
-                  addressLocality: "Thái Nguyên",
-                  addressCountry: "VN",
-                },
-              ],
+              email: CONTACT_EMAIL,
+              address: POSTAL_ADDRESSES,
+              sameAs: SAME_AS,
               contactPoint: {
                 "@type": "ContactPoint",
                 telephone: "+84-988-027-494",
-                email: "daotaogiongnoi@gmail.com",
+                email: CONTACT_EMAIL,
                 contactType: "customer service",
                 areaServed: "VN",
                 availableLanguage: "Vietnamese",

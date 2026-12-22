@@ -10,6 +10,7 @@ import {
 
 } from "react-icons/fa";
 import { SiZalo } from "react-icons/si";
+import { CONTACT_EMAIL, SOCIAL_LINKS } from "../../utils/siteInfo";
 
 export default function ContactPage() {
   const [activeTab, setActiveTab] = useState("contact");
@@ -37,13 +38,17 @@ export default function ContactPage() {
         address: "19 Nguyễn Gia Thiều, Hoàn Kiếm, Hà Nội"
       },
       {
-        name: "CS2 - Thái Nguyên",
-        address: "Tòa nhà Viettel, Số 4 Hoàng Văn Thụ, Thái Nguyên"
+        name: "CS2 - Hà Nội (Minh Khai)",
+        address: "Imperia Sky Garden, 423 Minh Khai, Hai Bà Trưng, Hà Nội"
+      },
+      {
+        name: "CS3 - Thái Nguyên",
+        address: "Tầng 3, Tòa nhà Viettel, Số 4 Hoàng Văn Thụ, TP. Thái Nguyên"
       }
     ],
     phone: "0988 02 7494",
-    email: "daotaogiongnoi@gmail.com",
-    fanpage: "https://www.facebook.com/profile.php?id=61564432965502",
+    email: CONTACT_EMAIL,
+    fanpage: SOCIAL_LINKS.facebook,
     workingHours: {
       weekdays: "Thứ 2 - Thứ 7: 8:00 - 20:00",
       weekend: "Chủ nhật: 9:00 - 20:00"
@@ -51,8 +56,8 @@ export default function ContactPage() {
   };
 
   const socialLinks = [
-    { name: "Facebook", icon: FaFacebookF, url: "https://www.facebook.com/profile.php?id=61564432965502", color: "bg-blue-600" },
-    { name: "YouTube", icon: FaYoutube, url: "https://www.youtube.com/btacademy", color: "bg-red-600" },
+    { name: "Facebook", icon: FaFacebookF, url: SOCIAL_LINKS.facebook, color: "bg-blue-600" },
+    { name: "YouTube", icon: FaYoutube, url: SOCIAL_LINKS.youtube, color: "bg-red-600" },
     { name: "Zalo", icon: SiZalo, url: "https://zalo.me/0988027494", color: "bg-blue-500" }
   ];
 
@@ -263,9 +268,26 @@ export default function ContactPage() {
                 </div>
               </div>
 
-              {/* CS2 - Thái Nguyên Map */}
+              {/* CS2 - Hà Nội (Minh Khai) Map */}
               <div>
-                <h4 className="text-lg font-semibold text-green-800 mb-3">CS2 - Thái Nguyên</h4>
+                <h4 className="text-lg font-semibold text-blue-800 mb-3">CS2 - Hà Nội (Minh Khai)</h4>
+                <div className="bg-white rounded-3xl overflow-hidden shadow-lg">
+                  <iframe
+                    title="Bản đồ BT Academy cơ sở Minh Khai"
+                    src="https://www.google.com/maps?q=Imperia%20Sky%20Garden%2C%20423%20Minh%20Khai%2C%20Hai%20B%C3%A0%20Tr%C6%B0ng%2C%20H%C3%A0%20N%E1%BB%99i&output=embed"
+                    width="100%"
+                    height="200"
+                    style={{ border: 0 }}
+                    allowFullScreen={true}
+                    loading="lazy"
+                    referrerPolicy="no-referrer-when-downgrade"
+                  ></iframe>
+                </div>
+              </div>
+
+              {/* CS3 - Thái Nguyên Map */}
+              <div>
+                <h4 className="text-lg font-semibold text-green-800 mb-3">CS3 - Thái Nguyên</h4>
                 <div className="bg-white rounded-3xl overflow-hidden shadow-lg">
                   <iframe
                     src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3709.7792792051196!2d105.8367287!3d21.594537100000004!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3135271ea3d9bd6b%3A0xfaa8f55caebc0043!2zVmlldHRlbCBUaMOhaSBOZ3V5w6puIC0gQ2hpIG5ow6FuaCBU4bqtcCDEkW_DoG4gQ8O0bmcgbmdoaeG7h3AgLSBWaeG7hW4gdGjhu5FuZyBRdcOibiDEkeG7mWk!5e0!3m2!1svi!2s!4v1758653790741!5m2!1svi!2s"

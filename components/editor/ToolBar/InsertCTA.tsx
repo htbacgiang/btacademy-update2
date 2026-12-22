@@ -9,9 +9,9 @@ interface Props {
   onToggle?(isOpen: boolean): void;
 }
 
-const DEFAULT_CTA_HTML_BOX = `<blockquote><p><strong>🎁 ĐĂNG KÝ TEST GIỌNG MIỄN PHÍ &amp; NHẬN TƯ VẤN LỘ TRÌNH 1:1</strong></p><p><strong>Hotline/Zalo:</strong> <strong><a href="https://zalo.me/0988027494" target="_blank" rel="noopener noreferrer">0988 02 74 94</a></strong> (Tư vấn chuyên sâu 24/7)<br><strong>Địa chỉ CS1:</strong> 19 Nguyễn Gia Thiều, Hoàn Kiếm, Hà Nội.<br><strong>Địa chỉ CS2:</strong> Tòa nhà Viettel, Số 4 Hoàng Văn Thụ, TP. Thái Nguyên.<br><strong>Fanpage:</strong> <a href="https://web.facebook.com/profile.php?id=61564432965502" target="_blank" rel="noopener noreferrer">BT Academy - Đào tạo giọng nói và thần thái doanh nghiệp</a><br><strong>Website:</strong> <a href="https://btacademy.com.vn/" target="_blank" rel="noopener noreferrer">btacademy.com.vn</a></p></blockquote><p></p>`;
+const DEFAULT_CTA_HTML_BOX = `<blockquote><p><strong>🎁 ĐĂNG KÝ TEST GIỌNG MIỄN PHÍ &amp; NHẬN TƯ VẤN LỘ TRÌNH 1:1</strong></p><p><strong>Hotline/Zalo:</strong> <strong><a href="https://zalo.me/0988027494" target="_blank" rel="noopener noreferrer">0988 02 74 94</a></strong> (Tư vấn chuyên sâu 24/7)<br><strong>Địa chỉ CS1:</strong> 19 Nguyễn Gia Thiều, Hoàn Kiếm, Hà Nội.<br><strong>Địa chỉ CS2:</strong> Imperia Sky Garden, 423 Minh Khai, Hai Bà Trưng, Hà Nội.<br><strong>Địa chỉ CS3:</strong> Tầng 3, Tòa nhà Viettel, Số 4 Hoàng Văn Thụ, TP. Thái Nguyên.<br><strong>Fanpage:</strong> <a href="https://web.facebook.com/profile.php?id=61564432965502" target="_blank" rel="noopener noreferrer">BT Academy - Đào tạo giọng nói và thần thái doanh nghiệp</a><br><strong>Website:</strong> <a href="https://btacademy.com.vn/" target="_blank" rel="noopener noreferrer">btacademy.com.vn</a></p></blockquote><p></p>`;
 
-const DEFAULT_CTA_HTML_TEXT = `<p><strong>🎁 ĐĂNG KÝ TEST GIỌNG MIỄN PHÍ &amp; NHẬN TƯ VẤN LỘ TRÌNH 1:1</strong><br><strong>Hotline/Zalo:</strong> <strong><a href="https://zalo.me/0988027494" target="_blank" rel="noopener noreferrer">0988 02 74 94</a></strong> (Tư vấn chuyên sâu 24/7)<br><strong>Địa chỉ CS1:</strong> 19 Nguyễn Gia Thiều, Hoàn Kiếm, Hà Nội.<br><strong>Địa chỉ CS2:</strong> Tòa nhà Viettel, Số 4 Hoàng Văn Thụ, TP. Thái Nguyên.<br><strong>Fanpage:</strong> <a href="https://web.facebook.com/profile.php?id=61564432965502" target="_blank" rel="noopener noreferrer">BT Academy - Đào tạo giọng nói và thần thái doanh nghiệp</a><br><strong>Website:</strong> <a href="https://btacademy.com.vn/" target="_blank" rel="noopener noreferrer">btacademy.com.vn</a></p><p></p>`;
+const DEFAULT_CTA_HTML_TEXT = `<p><strong>🎁 ĐĂNG KÝ TEST GIỌNG MIỄN PHÍ &amp; NHẬN TƯ VẤN LỘ TRÌNH 1:1</strong><br><strong>Hotline/Zalo:</strong> <strong><a href="https://zalo.me/0988027494" target="_blank" rel="noopener noreferrer">0988 02 74 94</a></strong> (Tư vấn chuyên sâu 24/7)<br><strong>Địa chỉ CS1:</strong> 19 Nguyễn Gia Thiều, Hoàn Kiếm, Hà Nội.<br><strong>Địa chỉ CS2:</strong> Imperia Sky Garden, 423 Minh Khai, Hai Bà Trưng, Hà Nội.<br><strong>Địa chỉ CS3:</strong> Tầng 3, Tòa nhà Viettel, Số 4 Hoàng Văn Thụ, TP. Thái Nguyên.<br><strong>Fanpage:</strong> <a href="https://web.facebook.com/profile.php?id=61564432965502" target="_blank" rel="noopener noreferrer">BT Academy - Đào tạo giọng nói và thần thái doanh nghiệp</a><br><strong>Website:</strong> <a href="https://btacademy.com.vn/" target="_blank" rel="noopener noreferrer">btacademy.com.vn</a></p><p></p>`;
 
 const InsertCTA: FC<Props> = ({ editor, onToggle }): JSX.Element => {
   const [visible, setVisible] = useState(false);
@@ -92,7 +92,10 @@ const InsertCTA: FC<Props> = ({ editor, onToggle }): JSX.Element => {
               <span className="font-bold text-gray-900 dark:text-gray-100">Địa chỉ CS1:</span> 19 Nguyễn Gia Thiều, Hoàn Kiếm, Hà Nội.
             </p>
             <p className="text-gray-600 dark:text-gray-300">
-              <span className="font-bold text-gray-900 dark:text-gray-100">Địa chỉ CS2:</span> Tòa nhà Viettel, Số 4 Hoàng Văn Thụ, TP. Thái Nguyên.
+              <span className="font-bold text-gray-900 dark:text-gray-100">Địa chỉ CS2:</span> Imperia Sky Garden, 423 Minh Khai, Hai Bà Trưng, Hà Nội.
+            </p>
+            <p className="text-gray-600 dark:text-gray-300">
+              <span className="font-bold text-gray-900 dark:text-gray-100">Địa chỉ CS3:</span> Tầng 3, Tòa nhà Viettel, Số 4 Hoàng Văn Thụ, TP. Thái Nguyên.
             </p>
             <p className="text-gray-600 dark:text-gray-300">
               <span className="font-bold text-gray-900 dark:text-gray-100">Fanpage:</span>{" "}

@@ -5,7 +5,7 @@ import { ScrollingGallery } from '../components/gallery';
 import DefaultLayout from '../components/layout/DefaultLayout';
 import { Target, Rocket, Gem, CheckCircle, MessageCircle, Users, Mic, FileText, Star, Building, Smartphone, BarChart3, Award, Home, ChevronRight } from 'lucide-react';
 import Link from 'next/link';
-import { SAME_AS } from '../utils/siteInfo';
+import { SAME_AS, POSTAL_ADDRESSES, CONTACT_EMAIL } from '../utils/siteInfo';
 
 const AboutBTAcademyPage = () => {
   // SEO meta data
@@ -38,25 +38,10 @@ const AboutBTAcademyPage = () => {
         "https://www.facebook.com/jerry.dcy"
       ]
     },
-    "address": [
-      {
-        "@type": "PostalAddress",
-        "streetAddress": "19 Nguyễn Gia Thiều",
-        "addressLocality": "Hoàn Kiếm",
-        "addressRegion": "Hà Nội",
-        "addressCountry": "VN"
-      },
-      {
-        "@type": "PostalAddress",
-        "streetAddress": "Tòa nhà Viettel, Số 4 Hoàng Văn Thụ",
-        "addressLocality": "TP. Thái Nguyên",
-        "addressRegion": "Thái Nguyên",
-        "addressCountry": "VN"
-      }
-    ],
+    "address": POSTAL_ADDRESSES,
     "telephone": "+84-988-027-494",
     "sameAs": SAME_AS,
-    "email": "daotaogiongnoi@gmail.com"
+    "email": CONTACT_EMAIL
   };
 
 
@@ -140,7 +125,8 @@ const AboutBTAcademyPage = () => {
               </p>
               <div className="bg-white p-1 rounded-lg border-l-4 border-green-600 mt-3">
                 <p className="mb-1">• Cơ sở 1: 19 Nguyễn Gia Thiều, Quận Hoàn Kiếm, Hà Nội.</p>
-                <p>• Cơ sở 2: Tầng 3, Tòa nhà Viettel, Hoàng Văn Thụ, TP. Thái Nguyên.</p>
+                <p className="mb-1">• Cơ sở 2: Imperia Sky Garden, 423 Minh Khai, Quận Hai Bà Trưng, Hà Nội.</p>
+                <p>• Cơ sở 3: Tầng 3, Tòa nhà Viettel, Số 4 Hoàng Văn Thụ, TP. Thái Nguyên.</p>
               </div>
               <p><strong>📞 Hotline tư vấn:</strong> <a href="tel:0988027494">098 802 7494</a></p>
 
@@ -735,8 +721,10 @@ const AboutBTAcademyPage = () => {
               <div className="space-y-1.5">
                 <p><strong>Trung Tâm Đào Tạo MC BT Academy</strong> – Đào tạo MC, Luyện Giọng & Kỹ năng giao tiếp</p>
                 <p><strong>📍 Trụ sở chính:</strong> 19 Nguyễn Gia Thiều, Quận Hoàn Kiếm, Hà Nội.</p>
+                <p><strong>📍 Cơ sở Minh Khai:</strong> Imperia Sky Garden, 423 Minh Khai, Quận Hai Bà Trưng, Hà Nội.</p>
+                <p><strong>📍 Cơ sở Thái Nguyên:</strong> Tầng 3, Tòa nhà Viettel, Số 4 Hoàng Văn Thụ, TP. Thái Nguyên.</p>
                 <p><strong>📞 Hotline tư vấn:</strong> <a href="tel:0988027494">098 802 7494</a></p>
-                <p><strong>📧 Email:</strong> <a href="mailto:daotaogiongnoi@gmail.com">daotaogiongnoi@gmail.com</a></p>
+                <p><strong>📧 Email:</strong> <a href="mailto:btacademy473@gmail.com">btacademy473@gmail.com</a></p>
               </div>
             </div>
           </section>

@@ -15,7 +15,7 @@ import TeachersSection from '../components/common/TeachersSection';
 import teachersData from '../data/teachers.json';
 import { ScrollingGallery } from '../components/gallery';
 import VideoGallery from '../components/common/VideoGallery';
-import { SAME_AS } from '../utils/siteInfo';
+import { SAME_AS, POSTAL_ADDRESSES, CONTACT_EMAIL } from '../utils/siteInfo';
 export default function Home({ posts, meta }) {
   // JSON-LD Schema.org cho BT Academy
   const jsonLd = {
@@ -28,20 +28,8 @@ export default function Home({ posts, meta }) {
     sameAs: SAME_AS,
     description:
       "BT Academy - Trung tâm đào tạo MC, Thuyết trình, Giọng nói hàng đầu tại Hà Nội và Thái Nguyên với đội ngũ giảng  viên giàu kinh nghiệm.",
-    address: [
-      {
-        "@type": "PostalAddress",
-        streetAddress: "19 Nguyễn Gia Thiều, Hoàn Kiếm",
-        addressLocality: "Hà Nội",
-        addressCountry: "VN",
-      },
-      {
-        "@type": "PostalAddress",
-        streetAddress: "Tòa nhà Viettel, Số 4 Hoàng Văn Thụ",
-        addressLocality: "Thái Nguyên",
-        addressCountry: "VN",
-      },
-    ],
+    address: POSTAL_ADDRESSES,
+    email: CONTACT_EMAIL,
     contactPoint: {
       "@type": "ContactPoint",
       telephone: "+84-988-027-494",

@@ -93,15 +93,20 @@ const HeroBanner = () => {
 
                   {/* Addresses */}
                   <div className="bg-white/60 rounded-xl p-4 sm:p-3 hover:bg-white/80 transition-all duration-200 border border-green-100">
-                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-3">
+                    <div className="grid grid-cols-1 sm:grid-cols-3 gap-3">
                       <div>
                         <p className="text-sm sm:text-base text-green-700 font-semibold">CS1 - Hà Nội</p>
                         <p className="text-sm text-gray-600 leading-relaxed">19 Nguyễn Gia Thiều, Hoàn Kiếm</p>
                       </div>
 
                       <div>
-                        <p className="text-sm sm:text-base text-emerald-700 font-semibold">CS2 - Thái Nguyên</p>
-                        <p className="text-sm text-gray-600 leading-relaxed">Tòa nhà Viettel, Số 4 Hoàng Văn Thụ</p>
+                        <p className="text-sm sm:text-base text-green-700 font-semibold">CS2 - Hà Nội</p>
+                        <p className="text-sm text-gray-600 leading-relaxed">Imperia Sky Garden, 423 Minh Khai, Hai Bà Trưng</p>
+                      </div>
+
+                      <div>
+                        <p className="text-sm sm:text-base text-emerald-700 font-semibold">CS3 - Thái Nguyên</p>
+                        <p className="text-sm text-gray-600 leading-relaxed">Tầng 3, Tòa nhà Viettel, Số 4 Hoàng Văn Thụ</p>
                       </div>
                     </div>
                   </div>

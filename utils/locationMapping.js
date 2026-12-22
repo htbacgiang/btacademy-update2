@@ -1,11 +1,11 @@
 export const locationMapping = {
   "CS1 - Hà Nội": {
     name: "Cơ sở 1 - Hà Nội",
-    address: "19 Nguyễn Gia Thiều, Hoàn Kiếm"
+    address: "19 Nguyễn Gia Thiều, Hoàn Kiếm, Hà Nội"
   },
   "CS2 - Thái Nguyên": {
     name: "Cơ sở 2 - Thái Nguyên",
-    address: "Tòa nhà Viettel, Số 4 Hoàng Văn Thụ"
+    address: "Tầng 3, Tòa nhà Viettel, Số 4 Hoàng Văn Thụ, TP. Thái Nguyên"
   },
   "Online": {
     name: "Online",

@@ -1,7 +1,7 @@
 import Head from "next/head";
 import DefaultLayout from "../../components/layout/DefaultLayout";
 import ContactPage from "../../components/common/ContactPage";
-import { SAME_AS } from "../../utils/siteInfo";
+import { SAME_AS, POSTAL_ADDRESSES, CONTACT_EMAIL } from "../../utils/siteInfo";
 
 export default function LienHe({ meta }) {
   // JSON-LD Schema.org cho trang liên hệ
@@ -13,26 +13,9 @@ export default function LienHe({ meta }) {
     "mainEntity": {
       "@type": "EducationalOrganization",
       "name": "BT Academy",
-      "address": [
-        {
-          "@type": "PostalAddress",
-          "name": "CS1 - Hà Nội",
-          "streetAddress": "19 Nguyễn Gia Thiều",
-          "addressLocality": "Hoàn Kiếm",
-          "addressRegion": "Hà Nội",
-          "postalCode": "100000",
-          "addressCountry": "VN"
-        },
-        {
-          "@type": "PostalAddress",
-          "name": "CS2 - Thái Nguyên",
-          "streetAddress": "Tòa nhà Viettel, Số 4 Hoàng Văn Thụ",
-          "addressLocality": "Thái Nguyên",
-          "addressRegion": "Thái Nguyên",
-          "postalCode": "240000",
-          "addressCountry": "VN"
-        }
-      ],
+      "url": "https://btacademy.com.vn",
+      "email": CONTACT_EMAIL,
+      "address": POSTAL_ADDRESSES,
       "contactPoint": [
         {
           "@type": "ContactPoint",
@@ -48,7 +31,7 @@ export default function LienHe({ meta }) {
         },
         {
           "@type": "ContactPoint",
-          "email": "daotaogiongnoi@gmail.com",
+          "email": CONTACT_EMAIL,
           "contactType": "customer service"
         }
       ],
@@ -84,7 +67,7 @@ export async function getServerSideProps() {
   const meta = {
     title: "Liên hệ BT Academy - Tư vấn khóa học và chương trình đào tạo",
     description:
-      "Liên hệ ngay với BT Academy để được tư vấn về các khóa học và chương trình đào tạo. Hotline 0988027494. Email: daotaogiongnoi@gmail.com. Đội ngũ tư vấn viên sẵn sàng hỗ trợ bạn.",
+      "Liên hệ ngay với BT Academy để được tư vấn về các khóa học và chương trình đào tạo. Hotline 0988027494. Email: btacademy473@gmail.com. Đội ngũ tư vấn viên sẵn sàng hỗ trợ bạn.",
     keywords:
       "liên hệ BT Academy, tư vấn khóa học, hotline BT Academy, địa chỉ BT Academy, email BT Academy, đào tạo lập trình, khóa học công nghệ, học lập trình",
     robots: "index, follow",
@@ -93,7 +76,7 @@ export async function getServerSideProps() {
     og: {
       title: "Liên hệ BT Academy - Tư vấn khóa học và chương trình đào tạo",
       description:
-        "Liên hệ ngay với BT Academy để được tư vấn về các khóa học và chương trình đào tạo. Hotline: 0988027494. Email: daotaogiongnoi@gmail.com. Đội ngũ tư vấn viên sẵn sàng hỗ trợ bạn.",
+        "Liên hệ ngay với BT Academy để được tư vấn về các khóa học và chương trình đào tạo. Hotline: 0988027494. Email: btacademy473@gmail.com. Đội ngũ tư vấn viên sẵn sàng hỗ trợ bạn.",
       type: "website",
       image: "https://btacademy.com.vn/images/banner-bta.jpg",
       imageWidth: "1200",
@@ -104,7 +87,7 @@ export async function getServerSideProps() {
       card: "summary_large_image",
       title: "Liên hệ BT Academy - Tư vấn khóa học và chương trình đào tạo",
       description:
-        "Liên hệ ngay với BT Academy để được tư vấn về các khóa học và chương trình đào tạo. Hotline: 0988027494. Email: daotaogiongnoi@gmail.com. Đội ngũ tư vấn viên sẵn sàng hỗ trợ bạn.",
+        "Liên hệ ngay với BT Academy để được tư vấn về các khóa học và chương trình đào tạo. Hotline: 0988027494. Email: btacademy473@gmail.com. Đội ngũ tư vấn viên sẵn sàng hỗ trợ bạn.",
       image: "https://btacademy.com.vn/images/banner-bta.jpg",
     },
   };

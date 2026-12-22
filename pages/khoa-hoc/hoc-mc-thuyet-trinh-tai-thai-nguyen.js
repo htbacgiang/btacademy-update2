@@ -6,6 +6,7 @@ import { Target, Rocket, Gem, CheckCircle, MessageCircle, Users, Mic, FileText, 
 import Link from 'next/link';
 import VoiceTestPopup from '../../components/common/VoiceTestPopup';
 import { ScrollingGallery } from '../../components/gallery';
+import { SAME_AS, CAMPUSES, CONTACT_EMAIL, toPostalAddress } from '../../utils/siteInfo';
 
 const HocMCThuyetTrinhThaiNguyenPage = () => {
   const [isVoiceTestOpen, setIsVoiceTestOpen] = useState(false);
@@ -33,15 +34,11 @@ const HocMCThuyetTrinhThaiNguyenPage = () => {
       "name": "Lê Bích Thủy",
       "jobTitle": "Nhà sáng lập BT Academy"
     },
-    "address": {
-      "@type": "PostalAddress",
-      "streetAddress": "Tầng 3, Tòa nhà Viettel, Số 4 Hoàng Văn Thụ",
-      "addressLocality": "TP. Thái Nguyên",
-      "addressRegion": "Thái Nguyên",
-      "addressCountry": "VN"
-    },
+    "address": toPostalAddress(CAMPUSES.thainguyen),
+    "parentOrganization": { "@id": "https://btacademy.com.vn/#organization" },
+    "sameAs": SAME_AS,
     "telephone": "+84-988-027-494",
-    "email": "daotaogiongnoi@gmail.com"
+    "email": CONTACT_EMAIL
   };
 
   const courseCards = [
@@ -673,9 +670,10 @@ const HocMCThuyetTrinhThaiNguyenPage = () => {
               <div className="space-y-1.5">
                 <p><strong>Trung Tâm Đào Tạo MC BT Academy</strong> – Đào tạo MC, Luyện Giọng & Kỹ năng giao tiếp</p>
                 <p><strong>📍 Trụ sở chính:</strong> 19 Nguyễn Gia Thiều, Quận Hoàn Kiếm, Hà Nội.</p>
-                <p><strong>📍 Cơ sở Thái Nguyên:</strong>Tòa nhà Viettel, 4 Hoàng Văn Thụ, Thái Nguyên.</p>
+                <p><strong>📍 Cơ sở Minh Khai:</strong> Imperia Sky Garden, 423 Minh Khai, Quận Hai Bà Trưng, Hà Nội.</p>
+                <p><strong>📍 Cơ sở Thái Nguyên:</strong> Tầng 3, Tòa nhà Viettel, Số 4 Hoàng Văn Thụ, TP. Thái Nguyên.</p>
                 <p><strong>📞 Hotline tư vấn:</strong> <a href="tel:0988027494">098 802 7494</a></p>
-                <p><strong>📧 Email:</strong> <a href="mailto:daotaogiongnoi@gmail.com">daotaogiongnoi@gmail.com</a></p>
+                <p><strong>📧 Email:</strong> <a href="mailto:btacademy473@gmail.com">btacademy473@gmail.com</a></p>
               </div>
             </div>
           </section>

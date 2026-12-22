@@ -12,7 +12,7 @@ import Course from '../../models/Course';
 import { trimText } from '../../utils/helper';
 import { toCloudinaryUrl } from '../../utils/cloudinary';
 import { getLocationInfo, formatLocationsForDisplay } from '../../utils/locationMapping';
-import { SAME_AS } from '../../utils/siteInfo';
+import { SAME_AS, CAMPUSES, toPlace } from '../../utils/siteInfo';
 
 const CourseDetail = ({ course, relatedCourses, meta }) => {
   const router = useRouter();
@@ -30,32 +30,9 @@ const CourseDetail = ({ course, relatedCourses, meta }) => {
     ? course.locations
     : ["CS1 - Hà Nội"];
 
-  const locationSchema = courseLocations.map(locCode => {
-    if (locCode === "CS2 - Thái Nguyên") {
-      return {
-        "@type": "Place",
-        "name": "BT Academy Thái Nguyên",
-        "address": {
-          "@type": "PostalAddress",
-          "streetAddress": "Tòa nhà Viettel, Số 4 Hoàng Văn Thụ",
-          "addressLocality": "Thành phố Thái Nguyên",
-          "addressRegion": "Thái Nguyên",
-          "addressCountry": "VN"
-        }
-      };
-    }
-    return {
-      "@type": "Place",
-      "name": "BT Academy Hà Nội",
-      "address": {
-        "@type": "PostalAddress",
-        "streetAddress": "19 Nguyễn Gia Thiều",
-        "addressLocality": "Hoàn Kiếm",
-        "addressRegion": "Hà Nội",
-        "addressCountry": "VN"
-      }
-    };
-  });
+  const locationSchema = courseLocations.map(locCode =>
+    locCode === CAMPUSES.thainguyen.code ? toPlace(CAMPUSES.thainguyen) : toPlace(CAMPUSES.hanoi)
+  );
 
   const offersSchema = course.price ? {
     "@type": "Offer",
@@ -412,7 +389,7 @@ const CourseDetail = ({ course, relatedCourses, meta }) => {
                       <svg className="w-4 h-4" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                         <path strokeLinecap="round" strokeLinejoin="round" strokeWidth={2} d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
                       </svg>
-                      <span>Email:daotaogiongnoi@gmail.com</span>
+                      <span>Email: btacademy473@gmail.com</span>
                     </div>
                   </div>
                 </div>

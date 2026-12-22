@@ -13,6 +13,7 @@ import {
   FaArrowRight
 } from "react-icons/fa";
 import { SiZalo } from "react-icons/si";
+import { CONTACT_EMAIL, SOCIAL_LINKS } from "../../utils/siteInfo";
 
 const Footer: React.FC = () => {
   const currentYear = new Date().getFullYear();
@@ -54,13 +55,13 @@ const Footer: React.FC = () => {
     {
       name: "Instagram",
       icon: FaInstagram,
-      href: "https://www.instagram.com/daotaomc",
+      href: SOCIAL_LINKS.instagram,
       color: "hover:bg-pink-600"
     },
     {
       name: "YouTube",
       icon: FaYoutube,
-      href: "https://www.youtube.com/btacademy",
+      href: SOCIAL_LINKS.youtube,
       color: "hover:bg-red-600"
     },
   ];
@@ -226,13 +227,27 @@ const Footer: React.FC = () => {
                     <FaMapMarkerAlt className="text-green-500 mt-1 flex-shrink-0" />
                     <div className="text-sm">
                       <Link
+                        href="/khoa-hoc/hoc-mc-thuyet-trinh-tai-ha-noi"
+                        className="block text-gray-100 font-semibold mb-1 hover:text-green-400 transition-colors"
+                        title="Học MC, thuyết trình tại Hà Nội - cơ sở Minh Khai"
+                      >
+                        CS2 - Hà Nội (Minh Khai):
+                      </Link>
+                      <p className="text-gray-300">Imperia Sky Garden, 423 Minh Khai, Hai Bà Trưng</p>
+                    </div>
+                  </div>
+
+                  <div className="flex items-start space-x-3">
+                    <FaMapMarkerAlt className="text-green-500 mt-1 flex-shrink-0" />
+                    <div className="text-sm">
+                      <Link
                         href="/khoa-hoc/hoc-mc-thuyet-trinh-tai-thai-nguyen"
                         className="block text-gray-100 font-semibold mb-1 hover:text-green-400 transition-colors"
                         title="Học MC, thuyết trình tại Thái Nguyên"
                       >
-                        CS2 - Thái Nguyên:
+                        CS3 - Thái Nguyên:
                       </Link>
-                      <p className="text-gray-300">Tòa nhà Viettel, 4 Hoàng Văn Thụ</p>
+                      <p className="text-gray-300">Tầng 3, Tòa nhà Viettel, Số 4 Hoàng Văn Thụ</p>
                     </div>
                   </div>
 
@@ -252,10 +267,10 @@ const Footer: React.FC = () => {
                     <FaEnvelope className="text-green-500 flex-shrink-0" />
                     <div>
                       <a
-                        href="mailto:daotaogiongnoi@gmail.com"
+                        href={`mailto:${CONTACT_EMAIL}`}
                         className="text-gray-300 hover:text-green-400 transition-colors text-sm"
                       >
-                        daotaogiongnoi@gmail.com
+                        {CONTACT_EMAIL}
                       </a>
                     </div>
                   </div>

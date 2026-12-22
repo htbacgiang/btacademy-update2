@@ -165,7 +165,7 @@ const HeroBannerV2 = () => {
                 {/* Đường kẻ ngăn cách */}
                 <div className="hidden md:block w-px h-10 bg-[#e5e7eb]" />
 
-                {/* 2 Cơ sở đào tạo - Mỗi cơ sở 1 dòng */}
+                {/* 3 Cơ sở đào tạo - Mỗi cơ sở 1 dòng */}
                 <div className="flex-1 flex flex-col gap-2 pt-2 md:pt-0 border-t md:border-t-0 border-gray-100">
                   {/* Dòng 1: CS1 - Hà Nội */}
                   <div className="flex items-center gap-2 text-xs">
@@ -178,14 +178,25 @@ const HeroBannerV2 = () => {
                     </span>
                   </div>
 
-                  {/* Dòng 2: CS2 - Thái Nguyên */}
+                  {/* Dòng 2: CS2 - Hà Nội (Minh Khai) */}
                   <div className="flex items-center gap-2 text-xs">
                     <MapPin className="w-4 h-4 text-[#22c55e] flex-shrink-0 stroke-[2.2]" />
                     <span className="font-bold text-[#111827] flex-shrink-0">
-                      CS2 - Thái Nguyên:
+                      CS2 - Hà Nội:
                     </span>
                     <span className="text-[#4b5563]">
-                      Tòa nhà Viettel, Số 4 Hoàng Văn Thụ
+                      Imperia Sky Garden, 423 Minh Khai, Hai Bà Trưng
+                    </span>
+                  </div>
+
+                  {/* Dòng 3: CS3 - Thái Nguyên */}
+                  <div className="flex items-center gap-2 text-xs">
+                    <MapPin className="w-4 h-4 text-[#22c55e] flex-shrink-0 stroke-[2.2]" />
+                    <span className="font-bold text-[#111827] flex-shrink-0">
+                      CS3 - Thái Nguyên:
+                    </span>
+                    <span className="text-[#4b5563]">
+                      Tầng 3, Tòa nhà Viettel, Số 4 Hoàng Văn Thụ
                     </span>
                   </div>
                 </div>

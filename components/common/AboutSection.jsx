@@ -129,10 +129,10 @@ const AboutSection = () => {
                     Hỗ trợ & Đăng ký:
                   </span>
                   <a
-                    href="mailto:daotaogiongnoi@gmail.com"
+                    href="mailto:btacademy473@gmail.com"
                     className="text-sm sm:text-base font-bold text-[#111827] hover:text-[#16a34a] transition-colors leading-none"
                   >
-                    daotaogiongnoi@gmail.com
+                    btacademy473@gmail.com
                   </a>
                 </div>
               </div>
